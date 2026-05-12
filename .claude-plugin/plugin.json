@@ -1,0 +1,9 @@
+{
+  "name": "freelancer-toolkit",
+  "version": "1.0.0",
+  "description": "A freelancer toolkit for client onboarding, content creation, and project management",
+  "author": {
+    "name": "Cynde Balero",
+    "email": "cynde.balero@gmail.com"
+  }
+}

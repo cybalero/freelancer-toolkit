@@ -1,0 +1,17 @@
+{
+  "name": "freelancer-toolkit-marketplace",
+  "owner": {
+    "name": "Cynde Balero",
+    "email": "cynde.balero@gmail.com"
+  },
+  "metadata": {
+    "description": "Freelancer toolkit plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "freelancer-toolkit",
+      "description": "A freelancer's toolkit for client onboarding, content creation, and project management",
+      "source": "./"
+    }
+  ]
+}

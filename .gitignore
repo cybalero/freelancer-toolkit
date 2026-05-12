@@ -1,0 +1,12 @@
+# Generated workflow artifacts — not part of the plugin
+demo-engagement/
+client-briefs/
+content/
+reports/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
